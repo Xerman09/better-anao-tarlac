@@ -31,7 +31,7 @@
 | **Native Languages** | Ilocano (predominant), Tagalog (Filipino), Pangasinan, Kapampangan | PSA / Regional Profile |
 | **Official LGU Website** | `https://www.anaotarlac.gov.ph` | LGU Anao |
 | **Official LGU Facebook** | `https://www.facebook.com/anaotarlac` | `anaotarlac.gov.ph` |
-| **Official LGU Emails** | `municipalityofanao@yahoo.com` · PESO: `pesoanaotarlac@gmail.com` · RHU: `anaorhu@gmail.com` | `anaotarlac.gov.ph` / DTI CMCI / PhilHealth |
+| **Official LGU Emails** | `municipalityofanao@yahoo.com` · `municipalityofanaotarlac@gmail.com` · PESO: `pesoanaotarlac@gmail.com` · RHU: `anaorhu@gmail.com` | `anaotarlac.gov.ph` / DTI CMCI / PhilHealth |
 
 ---
 
@@ -124,6 +124,7 @@
 * **Churches & Heritage:**
   * **Saint John Nepomucene Parish Church** (Diocese of Tarlac, Feast: May 16) — **Brgy. Poblacion**
   * **Iglesia Filipina Independiente (Aglipayan) Church** — **Brgy. Poblacion**
+  * **San Francisco Shrine (IFI)** — **Brgy. San Francisco West**
 * **DepEd Public Schools (SDO Tarlac Province — Anao District, 100% Verified Barangays):**
   1. **Anao National High School** (ID `300946`) — **Brgy. Poblacion**
   2. **Dolores Ongsiako Central Elementary School** (ID `106305`) — **Brgy. Poblacion**
@@ -132,20 +133,20 @@
   5. **San Francisco Elementary School** (ID `106308`) — **Brgy. San Francisco East**
   6. **San Jose Elementary School** (ID `106309`) — **Brgy. San Jose South**
   7. **Dagundon Elementary School** (ID `160004`) — **Brgy. Sinense**
-* **Verified Private School (`anaotarlac.gov.ph`):**
+* **Verified Private Schools (`anaotarlac.gov.ph` / DepEd / Diocese of Tarlac):**
+  * **Anao Catholic School** — **Brgy. Poblacion**
   * **New Life Learning School of San Roque** — **Brgy. San Roque**
-* *(Note: San Francisco Shrine (IFI), Anao Ylang-Ylang Processing Center, and Anao Catholic School are omitted from single-barangay GIS rows until exact single barangay confirmation is recorded per Guardrail G3.)*
+* *(Note: Anao Ylang-Ylang Processing Center is omitted from single-barangay GIS rows until exact single barangay confirmation is recorded per Guardrail G3.)*
 
 ---
 
 ## 8. Verified Emergency Hotlines & Utilities (Guardrail G6)
 
 * **National Emergency:** `911`
-* **Municipal Hall Telefax:** `(045) 606-9011` (`anaotarlac.gov.ph`)
-* **Office of the Municipal Mayor (Mobile):** `0977-639-4954` / `0926-627-0791` (`anaotarlac.gov.ph`)
+* **Municipal Hall Landlines / Telefax:** `(045) 606-9011` / `(045) 606-0590` (`anaotarlac.gov.ph`)
 * **MDRRMO / MDRRMC Anao:** `0939-349-0511` (`anaotarlac.gov.ph`) · **Tarlac PDRRMO Backup:** `0908-887-2339` / `0917-806-9276`
 * **PNP Anao Municipal Police Station:** `0998-598-5478` (`anaotarlac.gov.ph`)
-* **BFP Anao Fire Station:** Moncada–Anao Rd., Brgy. Poblacion (`911` national dispatch; third-party listing `0945-516-2458` omitted pending direct BFP Region III confirmation)
+* **BFP Anao Fire Station:** Moncada–Anao Rd., Brgy. San Francisco East (`911` national dispatch; third-party listing omitted pending direct BFP Region III confirmation)
 * **Anao Rural Health Unit (RHU):** `0928-330-8840` (PhilHealth CY 2026) · `0956-877-7936` / `0906-697-3005` / `0915-230-7634` (`anaotarlac.gov.ph`) · Email: `anaorhu@gmail.com`
 * **Nearest Hospitals:** **Cong. Enrique "Henry" M. Cojuangco Memorial District Hospital (Moncada)** `0998-593-4277` · **Tarlac Provincial Hospital** `(045) 491-8970` / `(045) 982-1234`
 * **Water Utility — Anao Water Supply System (AWSS / MEMO):** LGU-operated under Mun. Ord. 2006-115 / 2009-133 / 2013-152 (source: TG-56, Brgy. Santo Domingo). Contact Municipal Hall `(045) 606-9011`.

@@ -56,7 +56,7 @@
       title: 'Repair of Classrooms, Dolores Ongsiako CES, Anao, Tarlac',
       office: 'DPWH Tarlac 1st District Engineering Office',
       category: 'School Infrastructure',
-      coords: [15.7294, 120.6272],
+      coords: [15.72922, 120.62601],
       notes: 'Brgy. Poblacion, Anao, Tarlac (DepEd ID 106305). Notice to Proceed issued Jan. 10, 2024. Source: dpwh.gov.ph.',
     },
     {
@@ -64,7 +64,7 @@
       title: 'Repair of 1STY6CL Bantog ES, Anao, Tarlac',
       office: 'DPWH Tarlac 1st District Engineering Office',
       category: 'School Infrastructure',
-      coords: [15.7412, 120.6168],
+      coords: [15.77015, 120.62255],
       notes: 'Brgy. Bantog, Anao, Tarlac (DepEd ID 106306). Contract of Agreement signed Aug. 22, 2023. Source: dpwh.gov.ph.',
     },
   ];

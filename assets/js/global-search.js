@@ -49,6 +49,7 @@
     { title: 'San Francisco Elementary School', meta: 'DepEd ID 106308 · Brgy. San Francisco East, Anao, Tarlac', category: 'School', href: '#gis-directory' },
     { title: 'San Jose Elementary School', meta: 'DepEd ID 106309 · Brgy. San Jose South, Anao, Tarlac', category: 'School', href: '#gis-directory' },
     { title: 'Dagundon Elementary School', meta: 'DepEd ID 160004 · Brgy. Sinense, Anao, Tarlac', category: 'School', href: '#gis-directory' },
+    { title: 'Anao Catholic School', meta: 'Private School · Brgy. Poblacion, Anao, Tarlac', category: 'School', href: '#gis-directory' },
     { title: 'New Life Learning School of San Roque', meta: 'Private School · Brgy. San Roque, Anao, Tarlac', category: 'School', href: '#gis-directory' },
 
     // Frontline Offices & Services
@@ -68,6 +69,7 @@
     { title: 'Anao Municipal Hall & Town Plaza', meta: 'Brgy. Poblacion · Dr. Jose Rizal & Ninoy Aquino Statues', category: 'Landmark', href: '#landmarks-section' },
     { title: 'Saint John Nepomucene Parish Church', meta: 'Brgy. Poblacion · Diocese of Tarlac · Feast: May 16', category: 'Landmark', href: '#landmarks-section' },
     { title: 'Iglesia Filipina Independiente (IFI) Church', meta: 'Brgy. Poblacion, Anao, Tarlac', category: 'Landmark', href: '#landmarks-section' },
+    { title: 'San Francisco Shrine (IFI)', meta: 'Brgy. San Francisco West, Anao, Tarlac', category: 'Landmark', href: '#landmarks-section' },
     { title: 'Anao Public Market', meta: 'Brgy. Poblacion · Municipal commerce hub', category: 'Landmark', href: '#landmarks-section' },
     { title: 'Anao Welcome Arch', meta: 'Brgy. San Francisco West · Gateway to Ylang-Ylang Capital', category: 'Landmark', href: '#landmarks-section' },
 
