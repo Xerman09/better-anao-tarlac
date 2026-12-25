@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="BetterAnao — Anao, Tarlac">
+  <g>
+  <defs>
+    <linearGradient id="anao-navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#002370" />
+      <stop offset="100%" stop-color="#0032a0" />
+    </linearGradient>
+    <linearGradient id="anao-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe055" />
+      <stop offset="100%" stop-color="#f2c91d" />
+    </linearGradient>
+  </defs>
+  <!-- Civic Shield Base -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#anao-navy)" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+  <!-- Civic Orbit Arcs -->
+  <circle cx="32" cy="32" r="21" fill="none" stroke="rgba(242,201,29,0.28)" stroke-width="1.4" stroke-dasharray="18 8" />
+  <!-- Original 6-Petal Geometric Ylang-Ylang (Cananga odorata) Blossom -->
+  <g transform="translate(32,32)">
+    <path d="M0,-4 C4,-11 3,-19 0,-21 C-3,-19 -4,-11 0,-4 Z" fill="url(#anao-gold)" transform="rotate(0)" />
+    <path d="M0,-4 C4,-11 3,-19 0,-21 C-3,-19 -4,-11 0,-4 Z" fill="url(#anao-gold)" transform="rotate(60)" />
+    <path d="M0,-4 C4,-11 3,-19 0,-21 C-3,-19 -4,-11 0,-4 Z" fill="url(#anao-gold)" transform="rotate(120)" />
+    <path d="M0,-4 C4,-11 3,-19 0,-21 C-3,-19 -4,-11 0,-4 Z" fill="url(#anao-gold)" transform="rotate(180)" />
+    <path d="M0,-4 C4,-11 3,-19 0,-21 C-3,-19 -4,-11 0,-4 Z" fill="url(#anao-gold)" transform="rotate(240)" />
+    <path d="M0,-4 C4,-11 3,-19 0,-21 C-3,-19 -4,-11 0,-4 Z" fill="url(#anao-gold)" transform="rotate(300)" />
+    <circle cx="0" cy="0" r="5.2" fill="#ffffff" />
+    <circle cx="0" cy="0" r="2.8" fill="#1e6b3a" />
+  </g>
+</g>
+  <text x="74" y="34" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="800" fill="#0f172a" letter-spacing="-0.4">Better<tspan fill="#0032a0">Anao</tspan></text>
+  <text x="75" y="51" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#475569" letter-spacing="0.8">ANAO, TARLAC · ZIP 2310</text>
+</svg>
