@@ -245,95 +245,63 @@
     </div>
   </div>
 
-  <main class="container main-content">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-badge">
-        <i class="bi bi-hammer" aria-hidden="true"></i>
-        <span>Civic Portal Under Active Development</span>
-      </div>
+  <main id="main-content">
+    <!-- Hero Banner (.home-hero-v2) -->
+    <section class="home-hero-v2" aria-labelledby="hero-title">
+      <div class="hero-landmark-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-eyebrow">
+              <i class="bi bi-flower1" aria-hidden="true"></i>
+              <span data-i18n="hero-eyebrow">Municipality of Anao, Tarlac · Region III · ZIP 2310</span>
+            </div>
+            <h1 id="hero-title" data-i18n="hero-welcome">Welcome to Anao, Tarlac</h1>
+            <p class="hero-subtitle" data-i18n="hero-subtitle">
+              The Ylang-Ylang Capital of Tarlac — explore verified citizen services, 18-barangay open data, BLGF fiscal transparency, and live emergency hotlines for Anaoeños.
+            </p>
 
-      <h1 id="hero-title">
-        We are currently building <span class="accent">Better Anao, Tarlac</span>.
-      </h1>
+            <form id="hero-quick-search" class="hero-search-form" role="search" aria-label="Quick search Anao services">
+              <label for="hero-search-input" class="sr-only">Search Anao services, barangays, or offices</label>
+              <input
+                type="search"
+                id="hero-search-input"
+                placeholder="Search services, barangays (e.g., Sinense), or hotlines..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-primary" style="padding: 0.55rem 1.05rem;">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                Search
+              </button>
+            </form>
 
-      <p class="hero-subtitle">
-        A fast, zero-framework, citizen-first digital hub for the
-        <strong>Municipality of Anao, Tarlac</strong> &mdash; bringing public
-        services, interactive GIS maps, live weather monitoring, and open local data
-        into one accessible place.
-      </p>
+            <div class="hero-ctas">
+              <a href="#municipal-services-gateway" class="btn btn-gold">
+                <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
+                <span data-i18n="hero-cta-services">Explore Services</span>
+              </a>
+              <a href="#transparency-dashboard" class="btn btn-outline-light">
+                <i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i>
+                <span data-i18n="hero-cta-transparency">Public Transparency</span>
+              </a>
+            </div>
+          </div>
 
-      <div class="progress-card" aria-label="Development progress">
-        <div class="progress-header">
-          <span class="progress-label">
-            <i class="bi bi-gear-wide-connected" aria-hidden="true"></i>
-            Foundation &amp; Core Architecture
-          </span>
-          <span class="progress-stage">Phase 1 &bull; In Progress</span>
+          <aside class="hero-quick-card" aria-label="Anao, Tarlac Verified Snapshot">
+            <h2>
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Verified Municipal Profile
+            </h2>
+            <ul class="hero-quick-facts">
+              <li><span>Identity</span><strong>Ylang-Ylang Capital · #BagongAnao</strong></li>
+              <li><span>PSGC / ISO</span><strong class="tabular-nums">0306901000 · PH-TAR</strong></li>
+              <li><span>Population (PSA 2024)</span><strong class="tabular-nums">12,865 (18 Barangays)</strong></li>
+              <li><span>Income Class</span><strong>4th Class (DOF DO 074-2024)</strong></li>
+              <li><span>Legislative District</span><strong>1st District of Tarlac</strong></li>
+              <li><span>Registered Voters</span><strong class="tabular-nums">8,620 (COMELEC 2025)</strong></li>
+            </ul>
+          </aside>
         </div>
-        <div
-          class="progress-track"
-          role="progressbar"
-          aria-valuenow="25"
-          aria-valuemin="0"
-          aria-valuemax="100"
-          aria-label="Build progress"
-        >
-          <div class="progress-fill" style="width: 25%"></div>
-        </div>
-        <p class="progress-note">
-          Structuring municipal datasets, barangay directories, and offline-ready
-          static web architecture.
-        </p>
-      </div>
-    </section>
-
-    <section class="pillars" aria-labelledby="pillars-title">
-      <h2 id="pillars-title" class="section-heading">What&rsquo;s Coming to Better Anao</h2>
-      <div class="pillar-grid">
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-card-checklist" aria-hidden="true"></i>
-          </div>
-          <h3>Citizen Services &amp; Directory</h3>
-          <p>
-            Clear guides, office contacts, and LGU service directories across
-            Anao&rsquo;s municipal offices and barangays.
-          </p>
-        </article>
-
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-geo-alt" aria-hidden="true"></i>
-          </div>
-          <h3>GIS &amp; Infrastructure Map</h3>
-          <p>
-            Interactive mapping of public facilities, emergency hotlines, and
-            municipal infrastructure projects.
-          </p>
-        </article>
-
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-cloud-lightning-rain" aria-hidden="true"></i>
-          </div>
-          <h3>Live Weather &amp; Readiness</h3>
-          <p>
-            Real-time weather radar, typhoon tracking, and disaster preparedness
-            resources for Anao communities.
-          </p>
-        </article>
-
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
-          </div>
-          <h3>Open Data &amp; Transparency</h3>
-          <p>
-            Accessible, lightweight JSON-powered municipal profiles, budgets, and
-            civic updates built for everyone.
-          </p>
-        </article>
       </div>
     </section>
   </main>
