@@ -1,0 +1,28 @@
+{
+  "name": "betteranao",
+  "version": "1.0.0",
+  "description": "BetterAnao — Civic Portal for the Municipality of Anao, Tarlac",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/better-anao-tarlac.git"
+  },
+  "homepage": "https://betteranao.org",
+  "scripts": {
+    "verify": "node scripts/verify-pr-gate.js",
+    "generate:logo": "node scripts/generate_anao_logo.js",
+    "sync:news": "node scripts/sync-anao-news.js",
+    "sync:seo": "node scripts/sync-seo-domain.js https://betteranao.org"
+  },
+  "keywords": [
+    "anao-tarlac",
+    "tarlac",
+    "better-lgu",
+    "civic-tech",
+    "philippines",
+    "open-data",
+    "transparency",
+    "ylang-ylang-capital"
+  ],
+  "license": "MIT"
+}
