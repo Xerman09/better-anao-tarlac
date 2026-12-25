@@ -152,24 +152,72 @@
     </div>
   </div>
 
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="/" class="brand" aria-label="Better Anao, Tarlac Home">
-        <span class="brand-mark" aria-hidden="true">
-          <i class="bi bi-building-check"></i>
-        </span>
-        <span class="brand-text">
-          <strong>BetterAnao</strong>
-          <small>Anao, Tarlac</small>
-        </span>
+      <a href="#top" class="brand-link" aria-label="BetterAnao — Anao, Tarlac Home">
+        <img
+          src="assets/images/logo/logo-wordmark-dark.svg"
+          alt="BetterAnao — Anao, Tarlac"
+          class="brand-logo-img"
+          width="195"
+          height="42"
+          decoding="async"
+        />
       </a>
 
-      <span class="status-pill" role="status">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        Currently Building
-      </span>
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="#about-anao" data-i18n="nav-about">About</a>
+        <a href="#municipal-services-gateway" data-i18n="nav-services">Services</a>
+        <a href="#transparency-dashboard" data-i18n="nav-transparency">Transparency</a>
+        <a href="#explore-by-barangay" data-i18n="nav-barangays">Barangays</a>
+        <a href="#gis-directory" data-i18n="nav-gis">GIS Map</a>
+        <a href="#emergency-hotlines-directory" data-i18n="nav-hotlines">Hotlines</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="open-global-search" class="search-trigger-btn" aria-label="Search Anao, Tarlac (Ctrl+K)">
+          <i class="bi bi-search" aria-hidden="true"></i>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fil" aria-pressed="false">FIL</button>
+          <button type="button" class="lang-btn" data-lang="ilo" aria-pressed="false">ILO</button>
+        </div>
+
+        <button
+          type="button"
+          id="mobile-nav-toggle"
+          class="mobile-nav-toggle"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
     </div>
   </header>
+
+  <!-- Global Search Modal (Ctrl+K / Cmd+K) -->
+  <div id="global-search-modal" class="search-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="global-search-title" hidden>
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label for="global-search-input" id="global-search-title" class="sr-only">Search BetterAnao</label>
+        <input
+          type="search"
+          id="global-search-input"
+          placeholder="Search 18 barangays, officials, DepEd schools, services, or hotlines..."
+          autocomplete="off"
+        />
+        <button type="button" id="global-search-close" class="btn btn-outline" style="padding: 0.3rem 0.65rem;" aria-label="Close search">ESC</button>
+      </div>
+      <ul id="global-search-results" class="search-results-list" aria-live="polite"></ul>
+    </div>
+  </div>
 
   <main class="container main-content">
     <section class="hero" aria-labelledby="hero-title">
