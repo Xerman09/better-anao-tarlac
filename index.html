@@ -1015,6 +1015,154 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 3.5: Landmarks & Points of Interest (.landmarks-section) -->
+    <section id="landmarks-section" class="section landmarks-section" aria-labelledby="landmarks-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">
+            <i class="bi bi-camera-fill" aria-hidden="true"></i>
+            Civic Heritage &amp; Local Pride
+          </span>
+          <h2 id="landmarks-title" class="section-title">Landmarks &amp; Points of Interest</h2>
+          <p class="section-lead">
+            Explore Anao&rsquo;s verified civic landmarks, historic churches, public schools, and gateways across Brgy. Poblacion and Brgy. San Francisco West.
+          </p>
+        </div>
+
+        <!-- Featured Split-Layout Heritage Card -->
+        <article class="card featured-landmark">
+          <img
+            src="assets/images/landmarks/anao-municipal-hall-plaza.jpg"
+            alt="Anao Municipal Hall and Town Plaza in Brgy. Poblacion, Anao, Tarlac"
+            width="960"
+            height="640"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="featured-landmark-body">
+            <span class="section-kicker">Featured Civic Landmark</span>
+            <h3 style="margin: 0.45rem 0 0.5rem; font-size: 1.45rem;">Anao Municipal Hall &amp; Town Plaza</h3>
+            <p style="color: var(--text-secondary); margin: 0 0 1rem;">
+              Seat of municipal governance in <strong>Brgy. Poblacion</strong> (ZIP 2310), framed by the Town Plaza featuring the Dr. Jose P. Rizal and Sen. Benigno &ldquo;Ninoy&rdquo; S. Aquino statues and the annual March 16 Ylang-Ylang Festival grounds.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Anao+Municipal+Hall,+Poblacion,+Anao,+Tarlac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> View on Google Maps
+            </a>
+          </div>
+        </article>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-pills" id="landmark-filter-pills" role="group" aria-label="Filter landmarks by category" style="margin-bottom: 1.25rem;">
+          <button type="button" class="filter-pill active" data-landmark-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-landmark-filter="heritage-civic" aria-pressed="false">Heritage &amp; Civic</button>
+          <button type="button" class="filter-pill" data-landmark-filter="faith-culture" aria-pressed="false">Faith &amp; Culture</button>
+          <button type="button" class="filter-pill" data-landmark-filter="commerce-leisure" aria-pressed="false">Commerce &amp; Gateway</button>
+        </div>
+
+        <div class="grid-3" id="landmarks-grid">
+          <article class="card landmark-card" data-landmark-cat="faith-culture">
+            <img
+              src="assets/images/landmarks/st-john-nepomucene-parish.jpg"
+              alt="Saint John Nepomucene Parish Church in Brgy. Poblacion, Anao, Tarlac"
+              width="800"
+              height="533"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Faith &amp; Culture</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Saint John Nepomucene Parish Church</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Diocese of Tarlac parish in Brgy. Poblacion celebrating its town fiesta every May 16.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Saint+John+Nepomucene+Parish+Church,+Anao,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="commerce-leisure">
+            <img
+              src="assets/images/landmarks/anao-welcome-arch.jpg"
+              alt="Anao Welcome Arch in Brgy. San Francisco West, Anao, Tarlac"
+              width="800"
+              height="533"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Commerce &amp; Gateway</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Anao Welcome Arch</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Western gateway arch in Brgy. San Francisco West welcoming visitors to the Ylang-Ylang Capital of Tarlac.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Francisco+West,+Anao,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="commerce-leisure">
+            <img
+              src="assets/images/landmarks/anao-public-market.jpg"
+              alt="Anao Public Market in Brgy. Poblacion, Anao, Tarlac"
+              width="800"
+              height="533"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Commerce &amp; Gateway</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Anao Public Market</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Central agricultural trade and daily produce market located in Brgy. Poblacion.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Anao+Public+Market,+Poblacion,+Anao,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="heritage-civic">
+            <img
+              src="assets/images/landmarks/dolores-ongsiako-ces.jpg"
+              alt="Dolores Ongsiako Central Elementary School in Brgy. Poblacion, Anao, Tarlac"
+              width="800"
+              height="533"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Heritage &amp; Civic</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Dolores Ongsiako Central ES</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">DepEd central elementary school (ID 106305) in Brgy. Poblacion serving generations of Anaoeños.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Dolores+Ongsiako+Central+Elementary+School,+Anao,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="faith-culture">
+            <img
+              src="assets/images/landmarks/san-francisco-shrine.jpg"
+              alt="San Francisco Shrine (IFI) in Brgy. San Francisco West, Anao, Tarlac"
+              width="800"
+              height="533"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Faith &amp; Culture</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">San Francisco Shrine (IFI)</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Historic Iglesia Filipina Independiente shrine located in Brgy. San Francisco West.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Francisco+Shrine,+Anao,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
