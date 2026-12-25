@@ -1,0 +1,552 @@
+{
+  "municipality": "Anao, Tarlac",
+  "psgc": "0306901000",
+  "center": [
+    15.7303,
+    120.6264
+  ],
+  "bbox": [
+    15.6998017,
+    15.7858026,
+    120.5943166,
+    120.641518
+  ],
+  "categories": [
+    "Municipal Gov",
+    "Barangay",
+    "Health / Clinic",
+    "Schools",
+    "Landmarks"
+  ],
+  "boundary": {
+    "type": "Feature",
+    "properties": {
+      "name": "Municipality of Anao, Tarlac",
+      "psgc": "0306901000"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            120.5943166,
+            15.7808064
+          ],
+          [
+            120.5952158,
+            15.772769
+          ],
+          [
+            120.5970986,
+            15.7688871
+          ],
+          [
+            120.598147,
+            15.7667303
+          ],
+          [
+            120.5978457,
+            15.7651783
+          ],
+          [
+            120.5967872,
+            15.7630308
+          ],
+          [
+            120.5972162,
+            15.7595745
+          ],
+          [
+            120.5986281,
+            15.7589039
+          ],
+          [
+            120.5986352,
+            15.7589014
+          ],
+          [
+            120.6018808,
+            15.7573697
+          ],
+          [
+            120.6028048,
+            15.7569336
+          ],
+          [
+            120.6028123,
+            15.7546606
+          ],
+          [
+            120.6028125,
+            15.7546067
+          ],
+          [
+            120.6028145,
+            15.754344
+          ],
+          [
+            120.6028196,
+            15.7542776
+          ],
+          [
+            120.6028206,
+            15.7542527
+          ],
+          [
+            120.6028213,
+            15.7542368
+          ],
+          [
+            120.6028381,
+            15.7468969
+          ],
+          [
+            120.6025458,
+            15.7421142
+          ],
+          [
+            120.6002208,
+            15.7359127
+          ],
+          [
+            120.5982879,
+            15.7345204
+          ],
+          [
+            120.5978356,
+            15.7329324
+          ],
+          [
+            120.598794,
+            15.7309472
+          ],
+          [
+            120.5983001,
+            15.7271086
+          ],
+          [
+            120.5981515,
+            15.7262881
+          ],
+          [
+            120.5977572,
+            15.7237486
+          ],
+          [
+            120.5972795,
+            15.7217543
+          ],
+          [
+            120.5970888,
+            15.7207142
+          ],
+          [
+            120.5977227,
+            15.7180368
+          ],
+          [
+            120.5988532,
+            15.7152229
+          ],
+          [
+            120.6035859,
+            15.7137422
+          ],
+          [
+            120.6057219,
+            15.7165295
+          ],
+          [
+            120.609548,
+            15.7185011
+          ],
+          [
+            120.6166716,
+            15.7055298
+          ],
+          [
+            120.62013,
+            15.7058011
+          ],
+          [
+            120.6229936,
+            15.7034796
+          ],
+          [
+            120.6277164,
+            15.7053359
+          ],
+          [
+            120.6300053,
+            15.7062239
+          ],
+          [
+            120.635271,
+            15.702896
+          ],
+          [
+            120.641518,
+            15.6998017
+          ],
+          [
+            120.6387159,
+            15.707293
+          ],
+          [
+            120.638883,
+            15.7163959
+          ],
+          [
+            120.6323798,
+            15.7284753
+          ],
+          [
+            120.6308837,
+            15.7279524
+          ],
+          [
+            120.6307193,
+            15.7284373
+          ],
+          [
+            120.6297218,
+            15.7281115
+          ],
+          [
+            120.6290471,
+            15.7300482
+          ],
+          [
+            120.6289161,
+            15.7300967
+          ],
+          [
+            120.628486,
+            15.7313076
+          ],
+          [
+            120.6282695,
+            15.7322676
+          ],
+          [
+            120.6280901,
+            15.7330166
+          ],
+          [
+            120.6279463,
+            15.7332017
+          ],
+          [
+            120.6276119,
+            15.7334664
+          ],
+          [
+            120.6277506,
+            15.7339818
+          ],
+          [
+            120.6278211,
+            15.7346519
+          ],
+          [
+            120.6287255,
+            15.7346157
+          ],
+          [
+            120.6283204,
+            15.7417636
+          ],
+          [
+            120.6245276,
+            15.7627772
+          ],
+          [
+            120.624049,
+            15.7692894
+          ],
+          [
+            120.6232993,
+            15.7749662
+          ],
+          [
+            120.6207677,
+            15.7731557
+          ],
+          [
+            120.5967563,
+            15.7858026
+          ],
+          [
+            120.5943166,
+            15.7808064
+          ]
+        ]
+      ]
+    }
+  },
+  "pois": [
+    {
+      "name": "Anao Municipal Hall",
+      "category": "Municipal Gov",
+      "address": "Brgy. Poblacion, Anao, Tarlac 2310",
+      "phone": "(045) 606-9011",
+      "lat": 15.72898,
+      "lon": 120.6268
+    },
+    {
+      "name": "PNP Anao Municipal Police Station",
+      "category": "Municipal Gov",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "phone": "0998-598-5478",
+      "lat": 15.72908,
+      "lon": 120.62718
+    },
+    {
+      "name": "BFP Anao Fire Station",
+      "category": "Municipal Gov",
+      "address": "Moncada-Anao Rd., Brgy. San Francisco East, Anao, Tarlac",
+      "phone": "911",
+      "lat": 15.72056,
+      "lon": 120.6059
+    },
+    {
+      "name": "Anao Public Market",
+      "category": "Municipal Gov",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "lat": 15.73034,
+      "lon": 120.62666
+    },
+    {
+      "name": "Anao Rural Health Unit (RHU · DOH000000000003157)",
+      "category": "Health / Clinic",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "phone": "0928-330-8840",
+      "lat": 15.73028,
+      "lon": 120.62636
+    },
+    {
+      "name": "Anao National High School (DepEd ID 300946)",
+      "category": "Schools",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "lat": 15.72495,
+      "lon": 120.61689
+    },
+    {
+      "name": "Dolores Ongsiako Central Elementary School (DepEd ID 106305)",
+      "category": "Schools",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "lat": 15.72922,
+      "lon": 120.62601
+    },
+    {
+      "name": "Bantog Elementary School (DepEd ID 106306)",
+      "category": "Schools",
+      "address": "Brgy. Bantog, Anao, Tarlac",
+      "lat": 15.77015,
+      "lon": 120.62255
+    },
+    {
+      "name": "Casili Elementary School (DepEd ID 106307)",
+      "category": "Schools",
+      "address": "Brgy. Casili, Anao, Tarlac",
+      "lat": 15.7532,
+      "lon": 120.61208
+    },
+    {
+      "name": "San Francisco Elementary School (DepEd ID 106308)",
+      "category": "Schools",
+      "address": "Brgy. San Francisco East, Anao, Tarlac",
+      "lat": 15.72044,
+      "lon": 120.6069
+    },
+    {
+      "name": "San Jose Elementary School (DepEd ID 106309)",
+      "category": "Schools",
+      "address": "Brgy. San Jose South, Anao, Tarlac",
+      "lat": 15.7241,
+      "lon": 120.62072
+    },
+    {
+      "name": "Dagundon Elementary School (DepEd ID 160004)",
+      "category": "Schools",
+      "address": "Brgy. Sinense, Anao, Tarlac",
+      "lat": 15.76898,
+      "lon": 120.59664
+    },
+    {
+      "name": "Anao Catholic School",
+      "category": "Schools",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "lat": 15.73062,
+      "lon": 120.62588
+    },
+    {
+      "name": "New Life Learning School of San Roque",
+      "category": "Schools",
+      "address": "Brgy. San Roque, Anao, Tarlac",
+      "lat": 15.73225,
+      "lon": 120.62642
+    },
+    {
+      "name": "Anao Town Plaza (Rizal & Ninoy Aquino Statues)",
+      "category": "Landmarks",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "lat": 15.72983,
+      "lon": 120.62624
+    },
+    {
+      "name": "Saint John Nepomucene Parish Church",
+      "category": "Landmarks",
+      "address": "Brgy. Poblacion, Anao, Tarlac (Feast: May 16)",
+      "lat": 15.72985,
+      "lon": 120.62609
+    },
+    {
+      "name": "Iglesia Filipina Independiente (IFI) Church",
+      "category": "Landmarks",
+      "address": "Brgy. Poblacion, Anao, Tarlac",
+      "lat": 15.73048,
+      "lon": 120.62716
+    },
+    {
+      "name": "San Francisco Shrine (IFI)",
+      "category": "Landmarks",
+      "address": "Brgy. San Francisco West, Anao, Tarlac",
+      "lat": 15.72097,
+      "lon": 120.60246
+    },
+    {
+      "name": "Anao Welcome Arch",
+      "category": "Landmarks",
+      "address": "Brgy. San Francisco West, Anao, Tarlac",
+      "lat": 15.72076,
+      "lon": 120.6001
+    },
+    {
+      "name": "Barangay Baguindoc Hall",
+      "category": "Barangay",
+      "address": "Brgy. Baguindoc, Anao, Tarlac (Pop 447 · 296 voters)",
+      "lat": 15.74289,
+      "lon": 120.60551
+    },
+    {
+      "name": "Barangay Bantog Hall",
+      "category": "Barangay",
+      "address": "Brgy. Bantog, Anao, Tarlac (Pop 605 · 419 voters)",
+      "lat": 15.77043,
+      "lon": 120.62299
+    },
+    {
+      "name": "Barangay Campos Hall",
+      "category": "Barangay",
+      "address": "Brgy. Campos, Anao, Tarlac (Pop 429 · 274 voters)",
+      "lat": 15.72276,
+      "lon": 120.61047
+    },
+    {
+      "name": "Barangay Carmen Hall",
+      "category": "Barangay",
+      "address": "Brgy. Carmen, Anao, Tarlac (Pop 824 · 561 voters)",
+      "lat": 15.72889,
+      "lon": 120.62782
+    },
+    {
+      "name": "Barangay Casili Hall",
+      "category": "Barangay",
+      "address": "Brgy. Casili, Anao, Tarlac (Pop 1,087 · 684 voters)",
+      "lat": 15.75244,
+      "lon": 120.61202
+    },
+    {
+      "name": "Barangay Don Ramon Hall",
+      "category": "Barangay",
+      "address": "Brgy. Don Ramon, Anao, Tarlac (Pop 461 · 349 voters)",
+      "lat": 15.72734,
+      "lon": 120.62549
+    },
+    {
+      "name": "Barangay Hernando Hall",
+      "category": "Barangay",
+      "address": "Brgy. Hernando, Anao, Tarlac (Pop 516 · 351 voters)",
+      "lat": 15.72661,
+      "lon": 120.62294
+    },
+    {
+      "name": "Barangay Poblacion Hall",
+      "category": "Barangay",
+      "address": "Brgy. Poblacion, Anao, Tarlac (Pop 411 · 300 voters)",
+      "lat": 15.73054,
+      "lon": 120.6263
+    },
+    {
+      "name": "Barangay Rizal Hall",
+      "category": "Barangay",
+      "address": "Brgy. Rizal, Anao, Tarlac (Pop 926 · 562 voters)",
+      "lat": 15.73204,
+      "lon": 120.62453
+    },
+    {
+      "name": "Barangay San Francisco East Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Francisco East, Anao, Tarlac (Pop 698 · 444 voters)",
+      "lat": 15.72042,
+      "lon": 120.60768
+    },
+    {
+      "name": "Barangay San Francisco West Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Francisco West, Anao, Tarlac (Pop 1,233 · 825 voters)",
+      "lat": 15.72076,
+      "lon": 120.60122
+    },
+    {
+      "name": "Barangay San Jose North Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Jose North, Anao, Tarlac (Pop 432 · 344 voters)",
+      "lat": 15.7251,
+      "lon": 120.62066
+    },
+    {
+      "name": "Barangay San Jose South Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Jose South, Anao, Tarlac (Pop 491 · 358 voters)",
+      "lat": 15.72423,
+      "lon": 120.62103
+    },
+    {
+      "name": "Barangay San Juan Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Juan, Anao, Tarlac (Pop 461 · 372 voters)",
+      "lat": 15.73022,
+      "lon": 120.6245
+    },
+    {
+      "name": "Barangay San Roque Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Roque, Anao, Tarlac (Pop 937 · 653 voters)",
+      "lat": 15.73215,
+      "lon": 120.62671
+    },
+    {
+      "name": "Barangay Santo Domingo Hall",
+      "category": "Barangay",
+      "address": "Brgy. Santo Domingo, Anao, Tarlac (Pop 480 · 346 voters)",
+      "lat": 15.72606,
+      "lon": 120.62361
+    },
+    {
+      "name": "Barangay Sinense Hall",
+      "category": "Barangay",
+      "address": "Brgy. Sinense, Anao, Tarlac (Pop 1,298 · 827 voters)",
+      "lat": 15.75431,
+      "lon": 120.60287
+    },
+    {
+      "name": "Barangay Suaverdez Hall",
+      "category": "Barangay",
+      "address": "Brgy. Suaverdez, Anao, Tarlac (Pop 1,129 · 655 voters)",
+      "lat": 15.76482,
+      "lon": 120.62223
+    }
+  ]
+}
