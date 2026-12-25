@@ -160,3 +160,15 @@ Exclude identically named barangays and unrelated entities from all RSS news syn
 * **Brgy. Anao, Cabangan, Zambales** (`-Cabangan -Zambales`)
 * **Brgy. Anao, Piddig, Ilocos Norte** (`-Piddig -"Ilocos Norte"`)
 * **Dragan Tarlac** (former basketball player, `-Dragan`)
+
+---
+
+## 10. Pre-Launch QA Verification Record (Phase 4.8)
+
+* **PR Quality Gate (`node scripts/verify-pr-gate.js`):** PASSED (`0` errors)
+* **Single-Domain Consistency (`betteranao.org`):** PASSED (`0` mismatches)
+* **Leftover Template & Synthetic Placeholder Audit:** PASSED (`0` unintended matches)
+* **Cross-File Barangay Math Check:** `18` barangays · `pop2020 = 12,208` · `pop2024 = 12,865` · `voters2025 = 8,620` (`0` discrepancy)
+* **GIS POI Bounding-Box Check (`data/anao-gis.json`):** `37` verified POIs · `0` out-of-bounds inside OSM bbox `[15.6998017, 15.7858026, 120.5943166, 120.641518]`
+* **Orphaned Image Asset Audit:** `0` orphaned assets
+
