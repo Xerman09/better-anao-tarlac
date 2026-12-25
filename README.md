@@ -2,7 +2,7 @@
 
 An open, zero-framework, volunteer-built civic portal for the **Municipality of Anao, Tarlac** — *"The Ylang-Ylang Capital of Tarlac"* (Central Luzon / Region III · ZIP `2310` · PSGC `0306901000` · 18 Official Barangays).
 
-- **Live Domain:** [betteranao.org](https://betteranao.org)
+- **Live Domain:** [anao.bettertarlac.org](https://anao.bettertarlac.org)
 - **Official LGU Website:** [anaotarlac.gov.ph](https://www.anaotarlac.gov.ph)
 - **Official LGU Facebook:** [facebook.com/anaotarlac](https://www.facebook.com/anaotarlac)
 - **Cost to the People of Anao, Tarlac:** **₱0**
@@ -28,5 +28,5 @@ node scripts/generate_anao_logo.js
 node scripts/sync-anao-news.js
 
 # Sync canonical domain, sitemap.xml, and robots.txt
-node scripts/sync-seo-domain.js https://betteranao.org
+node scripts/sync-seo-domain.js https://anao.bettertarlac.org
 ```

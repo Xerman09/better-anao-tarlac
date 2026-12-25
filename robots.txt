@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://betteranao.org/sitemap.xml
+Sitemap: https://anao.bettertarlac.org/sitemap.xml

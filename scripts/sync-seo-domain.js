@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const rawOrigin = process.argv[2] || 'https://betteranao.org';
+const rawOrigin = process.argv[2] || 'https://anao.bettertarlac.org';
 const origin = rawOrigin.replace(/\/+$/, '');
 
 if (!/^https:\/\/[a-z0-9.-]+$/i.test(origin)) {
